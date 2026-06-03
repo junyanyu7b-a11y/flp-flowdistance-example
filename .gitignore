@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+
+flp_flowdistance_example.py
